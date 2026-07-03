@@ -1,0 +1,4 @@
+# Image digests pulled 2026-07-04 (local pin — re-pin by digest if ghcr :latest ever moves)
+ghcr.io/firecrawl/firecrawl@sha256:7d41d4a910cf7055425080eb197549ca81bb71e6c13fabb530cddb04990b4abd
+ghcr.io/firecrawl/playwright-service@sha256:6359b0d9070f27400b4a9b615509be06919e40121fc1fdc42d4efeddf02653d2
+ghcr.io/firecrawl/nuq-postgres@sha256:aed86f62858f29bd971abddcdeb301c12888098d2cf5d33c1ba42b053bc460f6
